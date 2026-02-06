@@ -1,0 +1,24 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff8f0;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  color: #c0392b;
+}
+
+.menu-item {
+  background: white;
+  border: 1px solid #ddd;
+  margin: 15px auto;
+  padding: 15px;
+  max-width: 400px;
+  border-radius: 8px;
+}
+
+.price {
+  font-weight: bold;
+  color: #27ae60;
+}
